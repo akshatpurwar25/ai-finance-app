@@ -24,3 +24,4 @@ if st.button("Categorize"):
         category = categorize(e)
         st.write(f"💸 *{e}* → 🗂 {category}")
         
+        st.write("✅ Categorization complete!")
