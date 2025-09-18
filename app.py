@@ -23,3 +23,4 @@ if st.button("Categorize"):
     for e in expenses:
         category = categorize(e)
         st.write(f"💸 *{e}* → 🗂 {category}")
+        
